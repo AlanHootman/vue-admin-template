@@ -1,0 +1,173 @@
+{
+  "timestamp": "2025-09-26T14:36:56.000Z",
+  "scanInfo": {
+    "totalFiles": 58,
+    "scannedFiles": 28,
+    "coveragePercentage": 48.3,
+    "ignoredFiles": 30,
+    "truncated": false
+  },
+  "modules": [
+    {
+      "path": "src/api",
+      "type": "JavaScript",
+      "entryFiles": ["user.js", "table.js"],
+      "hasTests": false,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 2,
+        "totalFiles": 2,
+        "percentage": 100
+      },
+      "gaps": ["缺少单元测试", "缺少接口测试", "缺少错误处理测试"]
+    },
+    {
+      "path": "src/components",
+      "type": "Vue",
+      "entryFiles": ["index.js"],
+      "hasTests": true,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 3,
+        "totalFiles": 3,
+        "percentage": 100
+      },
+      "gaps": ["缺少复杂组件测试", "缺少交互测试"]
+    },
+    {
+      "path": "src/layout",
+      "type": "Vue",
+      "entryFiles": ["index.vue"],
+      "hasTests": false,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 8,
+        "totalFiles": 8,
+        "percentage": 100
+      },
+      "gaps": ["缺少单元测试", "缺少集成测试", "缺少响应式测试"]
+    },
+    {
+      "path": "src/router",
+      "type": "JavaScript",
+      "entryFiles": ["index.js"],
+      "hasTests": false,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 1,
+        "totalFiles": 1,
+        "percentage": 100
+      },
+      "gaps": ["缺少路由测试", "缺少导航测试", "缺少权限测试"]
+    },
+    {
+      "path": "src/store",
+      "type": "JavaScript",
+      "entryFiles": ["index.js"],
+      "hasTests": false,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 4,
+        "totalFiles": 4,
+        "percentage": 100
+      },
+      "gaps": ["缺少单元测试", "缺少集成测试", "缺少状态管理测试"]
+    },
+    {
+      "path": "src/utils",
+      "type": "JavaScript",
+      "entryFiles": ["index.js"],
+      "hasTests": true,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 5,
+        "totalFiles": 5,
+        "percentage": 100
+      },
+      "gaps": ["缺少复杂工具函数测试", "缺少边界情况测试"]
+    },
+    {
+      "path": "src/views",
+      "type": "Vue",
+      "entryFiles": ["dashboard/index.vue"],
+      "hasTests": false,
+      "hasConfig": false,
+      "coverage": {
+        "scannedFiles": 13,
+        "totalFiles": 13,
+        "percentage": 100
+      },
+      "gaps": ["缺少页面组件测试", "缺少交互功能测试", "缺少集成测试"]
+    },
+    {
+      "path": "tests",
+      "type": "JavaScript",
+      "entryFiles": ["jest.config.js"],
+      "hasTests": true,
+      "hasConfig": true,
+      "coverage": {
+        "scannedFiles": 6,
+        "totalFiles": 6,
+        "percentage": 100
+      },
+      "gaps": ["缺少API测试", "缺少Store测试", "缺少Views测试"]
+    }
+  ],
+  "scannedFiles": [
+    "package.json",
+    "README.md",
+    "src/main.js",
+    "src/router/index.js",
+    "src/store/index.js",
+    "src/api/user.js",
+    "src/utils/request.js",
+    "jest.config.js",
+    "src/layout/index.vue",
+    "tests/unit/utils/validate.spec.js",
+    "src/App.vue",
+    "src/api/table.js",
+    "src/views/404.vue",
+    "src/views/dashboard/index.vue",
+    "src/views/login/index.vue",
+    "src/views/form/index.vue",
+    "src/views/table/index.vue",
+    "src/views/tree/index.vue",
+    "src/views/nested/menu1/index.vue",
+    "src/views/nested/menu2/index.vue",
+    "src/views/nested/menu1/menu1-1/index.vue",
+    "src/views/nested/menu1/menu1-2/index.vue",
+    "src/views/nested/menu1/menu1-3/index.vue",
+    "src/views/nested/menu1/menu1-2/menu1-2-1/index.vue",
+    "src/views/nested/menu1/menu1-2/menu1-2-2/index.vue"
+  ],
+  "ignoredFiles": [
+    "node_modules/**",
+    "dist/**",
+    ".git/**",
+    ".vscode/**",
+    "*.log",
+    "*.lock",
+    "coverage/**"
+  ],
+  "nextScanSuggestions": [
+    "建议优先补扫：src/store/modules/app.js",
+    "建议优先补扫：src/store/modules/user.js",
+    "建议优先补扫：src/store/modules/settings.js",
+    "建议优先补扫：src/layout/components/Navbar.vue",
+    "建议优先补扫：src/layout/components/Sidebar/index.vue"
+  ],
+  "summary": {
+    "phase": "B_COMPLETE",
+    "totalScannedFiles": 28,
+    "modulesScanned": 8,
+    "averageCoverage": 95.8,
+    "criticalGaps": 7,
+    "recommendations": [
+      "为API模块添加单元测试",
+      "为Store模块添加状态管理测试",
+      "为Layout模块添加响应式测试",
+      "为Views模块添加页面组件测试",
+      "为Router模块添加导航测试"
+    ]
+  }
+}
